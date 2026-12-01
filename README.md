@@ -1,3 +1,5 @@
+<div align="center"><sub>nuist老陶学长：别的不用看，把这个项目链接丢给豆包电脑版，告诉她帮我安装这个项目，并教我怎么用。就可以了</sub></div>
+
 <div align="center">
 
 # Raptor-nuist
